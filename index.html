@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Blog preview card</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body{
+      margin: 0;
+      background-color: hsl(47, 88%, 63%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+
+    }
+    .container{
+      width: 384px;
+      padding: 24px;
+      background-color: white;
+      border:1px solid black;
+      box-shadow: 8px 8px 0 black;
+      border-radius: 20px;
+    }
+    .banner {
+      margin: 0px;
+      width: 100%;
+      border-radius: 20px;
+    }
+    .container .card_meta .card_tag{
+      display: inline-block;
+      width: fit-content;
+      background-color: hsl(47, 88%, 63%);
+      padding: 4px 12px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      color: black;
+    }
+      .container .card_meta  .card_label{
+        display: block;
+        margin: 10px 0;
+        font-size: 13px;
+        color: black;
+      }
+      .card_article{
+        margin: 19px 0;
+      }
+      .card_article .card_title {
+        font-size: 20px;
+        font-weight: 700;
+        margin-bottom: 10px;
+      }
+      .card_article .card_title:hover{
+        color: hsl(47, 88%, 63%);
+        cursor: pointer;
+      }
+      .card_author{
+        display: flex;
+        align-items: center;
+        margin:19px 0;
+        gap:12px;
+        font-weight: 700;
+      }
+      .card_author img{
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+      }
+  </style>
+</head>
+<body>
+<div class="container">
+    <!-- 上方图片 -->
+    <img class="banner" src="assets\images\illustration-article.svg" >
+    <!-- 中间标签+日期（文章元信息） -->
+    <div class="card_meta">
+      <span class="card_tag">Learning</span>
+      <span class="card_label">Published 21 Dec 2023</span>
+    </div>
+    <!-- 文章内容（标题和摘要） -->
+    <div class="card_article">
+      <h2 class="card_title">HTML & CSS foundations</h2>
+      <p class="card_text">These languages are the backbone of every
+website, defining structure, content, and
+presentation.</p>
+    </div>
+    <!-- 作者信息 -->
+    <div class="card_author">
+        <img src="assets\images\image-avatar.webp" >
+        <span>Greg Hooper</span>
+    </div>
+</div>
+</body>
+</html>
